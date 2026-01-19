@@ -13,10 +13,10 @@ The app demonstrates dynamic routing, query parameter sorting, and clean compone
 - Responsive and professional UI
 
 ## Routes
-- /               → Home Page
-- /blog/:id       → Blog Details Page
-- /author/:id     → Author Page
-- *               → Not Found Page
+- "/" --------------→ Home Page
+- "/blog/:id" ------→ Blog Details Page
+- "/author/:id" ----→ Author Page
+- "*" --------------→ Not Found Page
 
 ## Tech Stack
 - React
@@ -35,7 +35,7 @@ The app demonstrates dynamic routing, query parameter sorting, and clean compone
    http://localhost:5173
 
 ## Hosting
-URL ----------> ""
+Live URL: ""
 
 ## Author
 Rounak Kantha.
