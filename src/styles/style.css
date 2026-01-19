@@ -1,0 +1,375 @@
+/* ===== Design Tokens ===== */
+
+:root {
+    --color-primary: #1d4ed8;
+    --color-primary-light: #3b82f6;
+    --color-bg: #f8fafc;
+    --color-card: #ffffff;
+    --color-text: #1f2933;
+    --color-muted: #6b7280;
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Reusable UI Elements ===== */
+
+.card {
+    background-color: var(--color-card);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    padding: 16px;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+    transition: box-shadow 0.2s ease;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: var(--radius-sm);
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-light);
+}
+
+.btn-secondary {
+    background-color: #e5e7eb;
+    color: #111827;
+}
+
+.btn-secondary:hover {
+    background-color: #d1d5db;
+}
+
+/* ===== HOME PAGE (PHASE 7B) ===== */
+
+.home-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.home-header {
+    margin-bottom: 32px;
+}
+
+.page-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.page-subtitle {
+    color: var(--color-muted);
+    margin-bottom: 24px;
+}
+
+/* ===== SORT BAR ===== */
+
+.sort-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.sort-label {
+    font-weight: 500;
+}
+
+.sort-btn.active {
+    background-color: var(--color-primary);
+    color: #ffffff;
+}
+
+/* ===== BLOG GRID ===== */
+
+.blog-grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== BLOG CARD ===== */
+
+.blog-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 220px;
+}
+
+.blog-title {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.author-badge {
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.card-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+/* ===== BLOG DETAILS PAGE (PHASE 7C) ===== */
+
+.blog-details-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+.blog-details-card {
+    padding: 32px;
+}
+
+.blog-details-header {
+    margin-bottom: 24px;
+}
+
+.blog-details-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.blog-details-author {
+    font-size: 14px;
+    color: var(--color-muted);
+}
+
+.blog-details-content {
+    font-size: 16px;
+    line-height: 1.75;
+    margin-bottom: 32px;
+}
+
+.blog-details-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* ===== AUTHOR PAGE (PHASE 7D) ===== */
+
+.author-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.author-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+}
+
+.author-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.author-subtitle {
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+/* ===== NOT FOUND PAGE (PHASE 7E) ===== */
+
+.notfound-container {
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.notfound-card {
+    text-align: center;
+    padding: 40px;
+    max-width: 400px;
+}
+
+.notfound-title {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.notfound-text {
+    color: var(--color-muted);
+    margin-bottom: 24px;
+}
+
+/* ===== STATUS TEXT POLISH ===== */
+
+.status-text {
+    text-align: center;
+    margin: 40px 0;
+    color: var(--color-muted);
+}
+
+.status-text.error {
+    color: #d32f2f;
+}
+
+/* =========================================================
+   PHASE 8B — MICRO-INTERACTIONS (CSS ONLY)
+   ========================================================= */
+
+/* ---------- GLOBAL TRANSITIONS ---------- */
+
+.card,
+.btn,
+a {
+    transition: all 0.2s ease;
+}
+
+/* ---------- CARD MICRO-INTERACTIONS ---------- */
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+/* ---------- BUTTON MICRO-INTERACTIONS ---------- */
+
+.btn {
+    gap: 6px;
+}
+
+.btn:hover {
+    filter: brightness(1.05);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* ---------- ACCESSIBILITY: FOCUS STATES ---------- */
+
+.btn:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+/* ---------- SORT BUTTON REFINEMENT ---------- */
+
+.sort-btn {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* ---------- LINK FEEDBACK ---------- */
+
+a:hover {
+    text-decoration: none;
+}
+
+/* ---------- STATUS TEXT ANIMATION ---------- */
+
+.status-text {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================================
+   PHASE 8C — FINAL UX TOUCHES
+   ========================================================= */
+
+/* ---------- ICON + TEXT ALIGNMENT ---------- */
+
+.btn,
+.author-badge,
+.blog-details-author {
+    display: inline-flex;
+    align-items: center;
+}
+
+/* ---------- BUTTON VISUAL BALANCE ---------- */
+
+.btn {
+    padding: 10px 16px;
+    line-height: 1;
+}
+
+/* ---------- CARD ACTIONS ALIGNMENT ---------- */
+
+.card-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* ---------- AUTHOR BADGE POLISH ---------- */
+
+.author-badge {
+    font-size: 13px;
+    color: var(--color-muted);
+    gap: 4px;
+}
+
+/* ---------- TOUCH-FRIENDLY MOBILE TARGETS ---------- */
+
+@media (max-width: 480px) {
+    .btn {
+        min-height: 44px;
+    }
+}
+
+/* ---------- REDUCE VISUAL NOISE ---------- */
+
+.page-subtitle {
+    max-width: 600px;
+}
