@@ -35,7 +35,7 @@ The app demonstrates dynamic routing, query parameter sorting, and clean compone
    http://localhost:5173
 
 ## Hosting
-Live URL: ""
+Live URL: "https://react-blog-app-pi-eight.vercel.app/"
 
 ## Author
 Rounak Kantha.
