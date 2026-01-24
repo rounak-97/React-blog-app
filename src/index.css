@@ -1,5 +1,3 @@
-/* ===== Global Reset & Base Styles ===== */
-
 *,
 *::before,
 *::after {
@@ -29,4 +27,3 @@ a {
 button {
   font-family: inherit;
 }
-
